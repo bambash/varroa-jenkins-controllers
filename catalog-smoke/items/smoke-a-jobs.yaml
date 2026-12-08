@@ -9,7 +9,7 @@ items:
               serverUrl: https://git.n8s.dev
               repoOwner: nate
               repository: varroa-cache-probe
-              credentialsId: anonymous
+              credentialsId: forge-probe
   - kind: pipeline
     name: agent-probe
     displayName: "Agent probe"
