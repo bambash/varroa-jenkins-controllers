@@ -9,6 +9,7 @@ items:
               serverUrl: https://git.n8s.dev
               repoOwner: nate
               repository: varroa-cache-probe
+              credentialsId: ""
     projectFactory:
       workflowBranchProjectFactory:
         scriptPath: Jenkinsfile
