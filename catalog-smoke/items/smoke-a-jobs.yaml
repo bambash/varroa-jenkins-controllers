@@ -5,17 +5,11 @@ items:
     sourcesList:
       - branchSource:
           source:
-            github:
-              repoOwner: bambash
-              repository: varroa-jenkins-controllers
-              traits:
-                - gitHubBranchDiscovery:
-                    strategyId: 1
-                - gitHubPullRequestDiscovery:
-                    strategyId: 2
-    projectFactory:
-      workflowBranchProjectFactory:
-        scriptPath: fixtures/cache-probe/Jenkinsfile
+            gitea:
+              serverUrl: https://git.n8s.dev
+              repoOwner: nate
+              repository: varroa-cache-probe
+              credentialsId: anonymous
   - kind: pipeline
     name: agent-probe
     displayName: "Agent probe"
