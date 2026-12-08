@@ -8,6 +8,12 @@ items:
     path: items/smoke-idle-pod.yaml
     version: "1.0.0"
     tags: [smoke]
+  - type: podtemplate
+    name: smoke-bare-pod
+    displayName: "Pod template with a container that holds no shell (smoke)"
+    path: items/smoke-bare-pod.yaml
+    version: "1.0.0"
+    tags: [smoke]
   - type: pipeline-template
     name: go-service
     displayName: "Go service (smoke)"
@@ -18,7 +24,7 @@ items:
     name: smoke-a-jobs
     displayName: "Smoke tenant jobs"
     path: items/smoke-a-jobs.yaml
-    version: "1.6.16"
+    version: "1.6.17"
     tags: [smoke]
   - type: item
     name: smoke-b-jobs

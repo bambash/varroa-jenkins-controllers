@@ -1,4 +1,17 @@
 items:
+  - kind: multibranch
+    name: cache-probe
+    displayName: "Build cache probe"
+    sourcesList:
+      - branchSource:
+          source:
+            gitea:
+              serverUrl: https://git.n8s.dev
+              repoOwner: nate
+              repository: varroa-cache-probe
+    projectFactory:
+      workflowBranchProjectFactory:
+        scriptPath: Jenkinsfile
   - kind: pipeline
     name: agent-probe
     displayName: "Agent probe"
