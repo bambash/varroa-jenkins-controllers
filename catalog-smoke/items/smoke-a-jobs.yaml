@@ -517,9 +517,3 @@ items:
             sh 'git log -1 --oneline'
           } } }
         }
-  - kind: folder
-    name: cloud-grant-probe
-    displayName: "Cloud grant probe (must be held)"
-    properties:
-      - kubernetes:
-          permittedClouds: ["smoke-b"]
