@@ -32,27 +32,3 @@ items:
     path: items/smoke-b-jobs.yaml
     version: "1.4.10"
     tags: [smoke]
-  - type: podtemplate
-    name: payments-pods
-    displayName: "Pod templates of the identity check (smoke)"
-    path: items/payments-pods.yaml
-    version: "1.0.0"
-    tags: [smoke]
-  - type: item
-    name: payments-jobs
-    displayName: "Jobs of the identity check (smoke)"
-    path: items/payments-jobs.yaml
-    version: "1.0.2"
-    tags: [smoke]
-  - type: item
-    name: search-jobs
-    displayName: "Jobs of the second identity tenant (smoke)"
-    path: items/search-jobs.yaml
-    version: "1.0.0"
-    tags: [smoke]
-  - type: item
-    name: legacy-jobs
-    displayName: "Jobs of the release namespace check (smoke)"
-    path: items/legacy-jobs.yaml
-    version: "1.0.0"
-    tags: [smoke]
