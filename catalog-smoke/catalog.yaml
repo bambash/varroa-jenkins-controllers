@@ -50,3 +50,9 @@ items:
     path: items/search-jobs.yaml
     version: "1.0.0"
     tags: [smoke]
+  - type: item
+    name: legacy-jobs
+    displayName: "Jobs of the release namespace check (smoke)"
+    path: items/legacy-jobs.yaml
+    version: "1.0.0"
+    tags: [smoke]
