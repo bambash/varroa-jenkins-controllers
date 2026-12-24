@@ -11,7 +11,7 @@ items:
     definition:
       script: |
         def own = 'check-' + env.BUILD_NUMBER
-        def opts = [cloud: 'payments', label: (params.LABEL ?: 'varroa-tenant-payments') + ' ' + own]
+        def opts = [cloud: 'payments', name: 'check', label: (params.LABEL ?: 'varroa-tenant-payments') + ' ' + own]
         if (params.SA) { opts.serviceAccount = params.SA }
         if (params.YAML) { opts.yaml = params.YAML }
         if (params.INHERIT) { opts.inheritFrom = params.INHERIT }
