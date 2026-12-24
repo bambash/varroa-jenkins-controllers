@@ -1,0 +1,21 @@
+- name: deploy
+  label: deploy
+  serviceAccount: deployer
+  podRetention: never
+  containers:
+    - name: jnlp
+      image: jenkins/inbound-agent:3384.v60d89463d9e0-1-jdk21
+      resourceRequestCpu: "50m"
+      resourceRequestMemory: 256Mi
+      resourceLimitCpu: "1"
+      resourceLimitMemory: 512Mi
+- name: plain
+  label: plain
+  podRetention: never
+  containers:
+    - name: jnlp
+      image: jenkins/inbound-agent:3384.v60d89463d9e0-1-jdk21
+      resourceRequestCpu: "50m"
+      resourceRequestMemory: 256Mi
+      resourceLimitCpu: "1"
+      resourceLimitMemory: 512Mi

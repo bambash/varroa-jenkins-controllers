@@ -1,0 +1,7 @@
+items:
+  - kind: pipeline
+    name: wait-shared
+    displayName: "Wait for a shared label"
+    definition:
+      script: |
+        node('shared-probe') { sh 'id' }
