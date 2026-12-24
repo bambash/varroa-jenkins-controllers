@@ -10,8 +10,8 @@ items:
       - string: {name: CMD, defaultValue: "id && sleep 60"}
     definition:
       script: |
-        def own = "check-${env.BUILD_NUMBER}"
-        def opts = [cloud: 'payments', label: "${params.LABEL ?: 'varroa-tenant-payments'} ${own}"]
+        def own = 'check-' + env.BUILD_NUMBER
+        def opts = [cloud: 'payments', label: (params.LABEL ?: 'varroa-tenant-payments') + ' ' + own]
         if (params.SA) { opts.serviceAccount = params.SA }
         if (params.YAML) { opts.yaml = params.YAML }
         if (params.INHERIT) { opts.inheritFrom = params.INHERIT }
